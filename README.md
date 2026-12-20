@@ -40,6 +40,12 @@ I bridge **real-world IT infrastructure &amp; endpoint security** with **practic
 - **Engineering Highlights:** Verified ITU-R BT.601 grayscale conversion, **EAR / MAR scoring module**, **6/6 passing unit tests**, CLI-configurable detector, CNN training script, companion **web alertness dashboard**, and corrected 10-page technical report PDF
 - **Stack:** `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS`
 
+#### 🤖 [Modular RAG + Tool-Calling AI Agent](https://github.com/asuser11/rag-agent-workflow)
+*Technical Support AI Agent — Grounded RAG, Guardrails & Automated CI*
+- **Architecture:** SHA-256 cached embeddings (`.txt`/`.md`/`.pdf`), cosine confidence gating, explicit tool-calling loop with citations & latency tracking
+- **Highlights:** Prompt-injection defense, **human-in-the-loop ticket drafting**, **6/6 passing offline unit tests**, **GitHub Actions CI**, and live eval harness
+- **Stack:** `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions`
+
 #### 📂 Other Repositories
 - [**house-price-prediction-ml**](https://github.com/asuser11/house-price-prediction-ml) — Supervised ML regression workflow with Python &amp; Scikit-learn
 - [**project_management_ml.py**](https://github.com/asuser11/project_management_ml.py) — Python ML experimentation &amp; utility scripts
