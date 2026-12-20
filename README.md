@@ -11,6 +11,9 @@
   <a href="mailto:amanmail999@gmail.com">
     <img src="https://img.shields.io/badge/Email-amanmail999%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://yogteck.com">
+    <img src="https://img.shields.io/badge/Company-Yogteck-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Yogteck Business Solutions" />
+  </a>
   <a href="https://github.com/asuser11/AI-Drowsiness-Detection-System">
     <img src="https://img.shields.io/badge/System_01-Drowsiness_Detection-0f294a?style=for-the-badge&logo=opencv&logoColor=22d3ee" alt="Drowsiness Detection" />
   </a>
@@ -27,6 +30,7 @@
 
 ```yaml
 engineer: Aman Sharma
+company: Yogteck Business Solutions (https://yogteck.com)
 location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2026
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
