@@ -47,7 +47,6 @@ I bridge **real-world IT infrastructure &amp; endpoint security** with **practic
 - **Stack:** `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions`
 
 #### 📂 Other Repositories
-- [**house-price-prediction-ml**](https://github.com/asuser11/house-price-prediction-ml) — Supervised ML regression workflow with Python &amp; Scikit-learn
 - [**project_management_ml.py**](https://github.com/asuser11/project_management_ml.py) — Python ML experimentation &amp; utility scripts
 
 ---
