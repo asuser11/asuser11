@@ -17,7 +17,7 @@
   <a href="https://github.com/asuser11/AI-Drowsiness-Detection-System">
     <img src="https://img.shields.io/badge/System_01-Drowsiness_Detection-0f294a?style=for-the-badge&logo=opencv&logoColor=22d3ee" alt="Drowsiness Detection" />
   </a>
-  <a href="https://github.com/asuser11/Grounded-RAG-Agent">
+  <a href="https://github.com/asuser11/AI-Automation-Agent-System">
     <img src="https://img.shields.io/badge/System_02-RAG_AI_Agent-171f42?style=for-the-badge&logo=githubactions&logoColor=a5b4fc" alt="RAG AI Agent" />
   </a>
 </p>
@@ -59,7 +59,7 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG
 | System | Engineering &amp; Verification Highlights | Stack |
 | :--- | :--- | :--- |
 | 🚗 [**AI Drowsiness Detection System**](https://github.com/asuser11/AI-Drowsiness-Detection-System)<br/>![CI](https://github.com/asuser11/AI-Drowsiness-Detection-System/actions/workflows/ci.yml/badge.svg) | Real-time webcam monitor combining **OpenCV Haar Cascades** + lightweight **24×24 grayscale CNN (Keras/TensorFlow)**, **ITU-R BT.601** luma conversion, **EAR / MAR scoring module**, **6/6 passing unit tests**, interactive web alertness dashboard, and a corrected 10-page technical report PDF. | `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS` |
-| 🤖 [**Grounded RAG Agent**](https://github.com/asuser11/Grounded-RAG-Agent)<br/>![CI](https://github.com/asuser11/Grounded-RAG-Agent/actions/workflows/ci.yml/badge.svg) | Technical support AI agent featuring **SHA-256 cached embeddings** (`.txt`/`.md`/`.pdf`), cosine confidence gating, explicit tool calling with citations &amp; `latency_ms` tracing, **prompt-injection defense**, **human-in-the-loop ticket drafting**, **6/6 offline unit tests**, and live evaluation harness. | `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions` |
+| 🤖 [**AI Automation Agent System**](https://github.com/asuser11/AI-Automation-Agent-System)<br/>![CI](https://github.com/asuser11/AI-Automation-Agent-System/actions/workflows/ci.yml/badge.svg) | Grounded RAG technical-support agent featuring **SHA-256 cached embeddings** (`.txt`/`.md`/`.pdf`), cosine confidence gating, explicit tool calling with citations &amp; `latency_ms` tracing, **prompt-injection defense**, **human-in-the-loop ticket drafting**, **6/6 offline unit tests**, and live evaluation harness. | `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions` |
 
 <details>
 <summary><strong>📚 Foundational Practice &amp; Next Focus</strong></summary>
