@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Email-amanmail999%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://yogteck.com">
-    <img src="https://img.shields.io/badge/Company-Yogteck-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Yogteck Business Solutions" />
+    <img src="https://img.shields.io/badge/Company-YogTeck-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="YogTeck Business Solutions Private Limited" />
   </a>
   <a href="https://github.com/asuser11/AI-Drowsiness-Detection-System">
     <img src="https://img.shields.io/badge/System_01-Drowsiness_Detection-0f294a?style=for-the-badge&logo=opencv&logoColor=22d3ee" alt="Drowsiness Detection" />
@@ -30,7 +30,7 @@
 
 ```yaml
 engineer: Aman Sharma
-company: Yogteck Business Solutions (https://yogteck.com)
+company: YogTeck Business Solutions Private Limited (https://yogteck.com)
 location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2026
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
@@ -58,7 +58,7 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG
 
 | System | Engineering &amp; Verification Highlights | Stack |
 | :--- | :--- | :--- |
-| 🚗 [**AI Drowsiness Detection System**](https://github.com/asuser11/AI-Drowsiness-Detection-System)<br/>`B.Tech Final Year Project` | Real-time webcam monitor combining **OpenCV Haar Cascades** + lightweight **24×24 grayscale CNN (Keras/TensorFlow)**, **ITU-R BT.601** luma conversion, **EAR / MAR scoring module**, **6/6 passing unit tests**, interactive web alertness dashboard, and a corrected 10-page technical report PDF. | `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS` |
+| 🚗 [**AI Drowsiness Detection System**](https://github.com/asuser11/AI-Drowsiness-Detection-System)<br/>![CI](https://github.com/asuser11/AI-Drowsiness-Detection-System/actions/workflows/ci.yml/badge.svg) | Real-time webcam monitor combining **OpenCV Haar Cascades** + lightweight **24×24 grayscale CNN (Keras/TensorFlow)**, **ITU-R BT.601** luma conversion, **EAR / MAR scoring module**, **6/6 passing unit tests**, interactive web alertness dashboard, and a corrected 10-page technical report PDF. | `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS` |
 | 🤖 [**Modular RAG + Tool-Calling AI Agent**](https://github.com/asuser11/rag-agent-workflow)<br/>![CI](https://github.com/asuser11/rag-agent-workflow/actions/workflows/ci.yml/badge.svg) | Technical support AI agent featuring **SHA-256 cached embeddings** (`.txt`/`.md`/`.pdf`), cosine confidence gating, explicit tool calling with citations &amp; `latency_ms` tracing, **prompt-injection defense**, **human-in-the-loop ticket drafting**, **6/6 offline unit tests**, and live evaluation harness. | `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions` |
 
 <details>
