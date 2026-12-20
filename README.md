@@ -14,6 +14,9 @@
   <a href="https://yogteck.com">
     <img src="https://img.shields.io/badge/Company-YogTeck-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="YogTeck Business Solutions Private Limited" />
   </a>
+  <a href="https://www.youtube.com/@okas11">
+    <img src="https://img.shields.io/badge/YouTube-Spiritual_Discovery_Pro-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Spiritual Discovery Pro" />
+  </a>
   <a href="https://github.com/asuser11/AI-Drowsiness-Detection-System">
     <img src="https://img.shields.io/badge/System_01-Drowsiness_Detection-0f294a?style=for-the-badge&logo=opencv&logoColor=22d3ee" alt="Drowsiness Detection" />
   </a>
