@@ -36,8 +36,9 @@ experience:
   duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
   domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
-  - IIT Mandi (H.P.) — Artificial Intelligence & Robotics (Prayas 2.0, 2023)
-  - Google Virtual Internships — AI-ML & Android Developer (2024)
+  - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023"
+  - "AI-ML Virtual Internship (10 weeks, Grade A) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Jan–Mar 2024)"
+  - "Android Developer Virtual Internship (10 weeks) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Apr–Jun 2024)"
 target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG & Agent Systems]
 ```
 
@@ -65,6 +66,16 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG
 - **Next R&amp;D Focus:** Designing a modular, **Zero-Trust Multilingual Voice AI OS Assistant** combining open-weight expressive speech synthesis, real-time RAG, and permission-gated OS tool adapters.
 
 </details>
+
+---
+
+### 📜 Verified Credentials &amp; Certifications
+
+| Program | Issuing Organization | Dates / Duration | Notes / Verification |
+| :--- | :--- | :--- | :--- |
+| **PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence** | **Centre for Continuing Education (CCE), IIT Mandi** *(with UP Skill Development Mission)* | 5 Jun – 4 Jul 2023 *(1 month)* | Hands-on Robotics &amp; AI camp |
+| **AI-ML Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Jan – Mar 2024 *(10 weeks)* | **Grade A (Very Good)** · Cert ID: `4baa804208fef5507edf1af4ac01cbc7` |
+| **Android Developer Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Apr – Jun 2024 *(10 weeks)* | Cert ID: `cf3e8f8c9ccfaf25b2a083eef5521932` |
 
 ---
 
