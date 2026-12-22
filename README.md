@@ -28,7 +28,7 @@
 ```yaml
 engineer: Aman Sharma
 location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
-education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2026
+education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2027 (Expected; Final Semester Pending)
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
 experience:
   organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
