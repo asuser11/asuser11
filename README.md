@@ -31,11 +31,13 @@ location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2026
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
 experience:
-  organization: DMSRDE (DRDO), Kanpur
-  role: Apprenticeship Trainee
+  organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
+  role: Technician Apprentice (Computer Science & Engineering, NATS)
   duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
+  assessment: Very Good · 9/10 (Excellent) across 9 assessed competencies
   domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
+  - "Certificate of Proficiency (NATS, MoE, GoI) — BOAT (Northern Region), Kanpur · DMSRDE (DRDO), Very Good (16 Oct 2019 – 15 Oct 2020)"
   - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023"
   - "AI-ML Virtual Internship (10 weeks, Grade A) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Jan–Mar 2024)"
   - "Android Developer Virtual Internship (10 weeks) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Apr–Jun 2024)"
@@ -73,6 +75,7 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG
 
 | Program | Issuing Organization | Dates / Duration | Notes / Verification |
 | :--- | :--- | :--- | :--- |
+| **Certificate of Proficiency — Technician Apprentice (CSE)** | **Board of Apprenticeship Training (Northern Region), Kanpur** *(NATS, Ministry of Education, GoI — Training at DMSRDE, DRDO)* | 16 Oct 2019 – 15 Oct 2020 *(Issued 06 Apr 2021)* | **Overall: Very Good** · **9/10 (Excellent)** across all 9 General &amp; Technical competencies *(baseline 3–4 → 9/10)* |
 | **PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence** | **Centre for Continuing Education (CCE), IIT Mandi** *(with UP Skill Development Mission)* | 5 Jun – 4 Jul 2023 *(1 month)* | Hands-on Robotics &amp; AI camp |
 | **AI-ML Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Jan – Mar 2024 *(10 weeks)* | **Grade A (Very Good)** · Cert ID: `4baa804208fef5507edf1af4ac01cbc7` |
 | **Android Developer Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Apr – Jun 2024 *(10 weeks)* | Cert ID: `cf3e8f8c9ccfaf25b2a083eef5521932` |
