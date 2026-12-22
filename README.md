@@ -11,9 +11,6 @@
   <a href="mailto:amanmail999@gmail.com">
     <img src="https://img.shields.io/badge/Email-amanmail999%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://yogteck.com">
-    <img src="https://img.shields.io/badge/Company-YogTeck-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="YogTeck Business Solutions Private Limited" />
-  </a>
   <a href="https://github.com/asuser11/AI-Drowsiness-Detection-System">
     <img src="https://img.shields.io/badge/System_01-Drowsiness_Detection-0f294a?style=for-the-badge&logo=opencv&logoColor=22d3ee" alt="Drowsiness Detection" />
   </a>
@@ -30,13 +27,13 @@
 
 ```yaml
 engineer: Aman Sharma
-company: YogTeck Business Solutions Private Limited (https://yogteck.com)
 location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2026
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
 experience:
   organization: DMSRDE (DRDO), Kanpur
-  duration: 3.5+ Years (Oct 2019 – May 2023)
+  role: Apprenticeship Trainee
+  duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
   domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
   - IIT Mandi (H.P.) — Artificial Intelligence & Robotics (Prayas 2.0, 2023)
@@ -58,8 +55,8 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, Computer Vision, RAG
 
 | System | Engineering &amp; Verification Highlights | Stack |
 | :--- | :--- | :--- |
-| 🚗 [**AI Drowsiness Detection System**](https://github.com/asuser11/AI-Drowsiness-Detection-System)<br/>![CI](https://github.com/asuser11/AI-Drowsiness-Detection-System/actions/workflows/ci.yml/badge.svg) | Real-time webcam monitor combining **OpenCV Haar Cascades** + lightweight **24×24 grayscale CNN (Keras/TensorFlow)**, **ITU-R BT.601** luma conversion, **EAR / MAR scoring module**, **6/6 passing unit tests**, interactive web alertness dashboard, and a corrected 10-page technical report PDF. | `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS` |
-| 🤖 [**AI Agent Automation System**](https://github.com/asuser11/AI-Agent-Automation-System)<br/>![CI](https://github.com/asuser11/AI-Agent-Automation-System/actions/workflows/ci.yml/badge.svg) | **v2.0 Meta-Agent Framework** (`src/` layout) that dynamically creates, validates &amp; runs least-privilege specialist AI agents with **SHA-256 blueprints**, bounded spawn depth/fleet cap, pluggable **cached RAG**, Data Ops CSV/JSON profiler, HITL ticket drafting, **12/12 automated tests**, and offline CLI demo. | `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions` |
+| 🚗 [**AI Drowsiness Detection System**](https://github.com/asuser11/AI-Drowsiness-Detection-System)<br/>![CI](https://github.com/asuser11/AI-Drowsiness-Detection-System/actions/workflows/ci.yml/badge.svg) | B.Tech team project combining **OpenCV Haar Cascades** + lightweight **24×24 grayscale CNN (Keras/TensorFlow)**, **ITU-R BT.601** luma conversion, **EAR / MAR scoring module**, **11/11 passing unit tests** (6 metrics + 5 preprocessing), separate companion web alertness dashboard, and a corrected 10-page technical report PDF. | `Python` `OpenCV` `TensorFlow` `Keras` `NumPy` `Scikit-learn` `HTML/CSS/JS` |
+| 🤖 [**AI Agent Automation System**](https://github.com/asuser11/AI-Agent-Automation-System)<br/>![CI](https://github.com/asuser11/AI-Agent-Automation-System/actions/workflows/ci.yml/badge.svg) | **v2.0 Meta-Agent Framework** (`src/` layout) that dynamically creates, validates &amp; runs least-privilege specialist AI agents with **SHA-256 blueprints**, bounded spawn depth/fleet cap, pluggable **cached RAG**, Data Ops CSV/JSON profiler, HITL ticket drafting, **12/12 passing tests**, and CI-verified offline CLI smoke test. | `Python` `Google GenAI SDK` `NumPy` `PyPDF` `GitHub Actions` |
 
 <details>
 <summary><strong>📚 Foundational Practice &amp; Next Focus</strong></summary>
