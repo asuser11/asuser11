@@ -31,11 +31,15 @@ location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2027 (Expected; Final Semester Pending)
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
 experience:
-  organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
-  role: Technician Apprentice (Computer Science & Engineering, NATS)
-  duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
-  assessment: Very Good · 9/10 (Excellent) across 9 assessed competencies
-  domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
+  - organization: Centre for Continuing Education (CCE), IIT Mandi *(with UP Skill Development Mission)*
+    role: Summer Trainee — PRAYAS 2.0 (Robotics & AI, Fully Residential Program)
+    duration: 1 Month (5 Jun – 4 Jul 2023)
+    domains: [Python Bot Programming, Sensors & Actuators, Electronics, AI & Robotics Fundamentals]
+  - organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
+    role: Technician Apprentice (Computer Science & Engineering, NATS)
+    duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
+    assessment: Very Good · 9/10 (Excellent) across 9 assessed competencies
+    domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
   - "Certificate of Proficiency (NATS, MoE, GoI) — BOAT (Northern Region), Kanpur · DMSRDE (DRDO), Very Good (16 Oct 2019 – 15 Oct 2020)"
   - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023"
