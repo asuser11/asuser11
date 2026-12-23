@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Aman Sharma — AI/ML &amp; Data Operations Engineer" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Aman Sharma — AI/ML Engineer" />
 
 <br/>
 
@@ -23,18 +23,19 @@
 
 ---
 
-### `whoami.yml` — Engineering Profile
+### `whoami.yml` — AI/ML Engineering Profile
 
 ```yaml
 engineer: Aman Sharma
+headline: "AI/ML Engineer (Entry-Level) | Python, TensorFlow, OpenCV, RAG & LLM Agents | Computer Vision & CI-Tested Systems | B.Tech CSE (AI & ML, 2027) | Ex-DRDO (NATS)"
 location: Kanpur, Uttar Pradesh, India (Open to Relocation & Remote)
 education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanpur (AKTU), 2023–2027 (Expected; Final Semester Pending)
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
-experience:
-  - organization: Centre for Continuing Education (CCE), IIT Mandi *(with UP Skill Development Mission)*
-    role: Summer Trainee — PRAYAS 2.0 (Robotics & AI, Fully Residential Program)
-    duration: 1 Month (5 Jun – 4 Jul 2023)
-    domains: [Python Bot Programming, Sensors & Actuators, Electronics, AI & Robotics Fundamentals]
+experience_and_training:
+  - organization: Centre for Continuing Education (CCE), Indian Institute of Technology (IIT) Mandi (with UP Skill Development Mission)
+    role: Summer Trainee — PRAYAS 2.0 (Robotics & Artificial Intelligence)
+    duration: 1 Month (5 Jun 2023 – 4 Jul 2023 · Fully Residential Summer Training)
+    focus: [Python Bot Programming, Robotics & AI Fundamentals, Electronics, Sensors & Actuators, Prototype Development]
   - organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
     role: Technician Apprentice (Computer Science & Engineering, NATS)
     duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
@@ -42,10 +43,10 @@ experience:
     domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
   - "Certificate of Proficiency (NATS, MoE, GoI) — BOAT (Northern Region), Kanpur · DMSRDE (DRDO), Very Good (16 Oct 2019 – 15 Oct 2020)"
-  - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023"
+  - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023 (Certified by Dr. Tushar Jain & Dr. Laxmidhar Behera)"
   - "AI-ML Virtual Internship (10 weeks, Grade A) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Jan–Mar 2024)"
   - "Android Developer Virtual Internship (10 weeks) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Apr–Jun 2024)"
-target_roles: [AI/ML Engineer (Entry-Level / Junior), Computer Vision, RAG & LLM Agent Systems, AI Engineering Intern]
+target_roles: [Entry-Level / Junior AI/ML Engineer, Computer Vision Engineer, RAG & LLM Agent Systems, Python Developer (AI/ML), AI Engineering Intern]
 ```
 
 ---
@@ -80,7 +81,7 @@ target_roles: [AI/ML Engineer (Entry-Level / Junior), Computer Vision, RAG & LLM
 | Program | Issuing Organization | Dates / Duration | Notes / Verification |
 | :--- | :--- | :--- | :--- |
 | **Certificate of Proficiency — Technician Apprentice (CSE)** | **Board of Apprenticeship Training (Northern Region), Kanpur** *(NATS, Ministry of Education, GoI — Training at DMSRDE, DRDO)* | 16 Oct 2019 – 15 Oct 2020 *(Issued 06 Apr 2021)* | **Overall: Very Good** · **9/10 (Excellent)** across all 9 General &amp; Technical competencies *(baseline 3–4 → 9/10)* |
-| **PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence** | **Centre for Continuing Education (CCE), IIT Mandi** *(with UP Skill Development Mission)* | 5 Jun – 4 Jul 2023 *(1 month)* | Hands-on Robotics &amp; AI camp |
+| **PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence** | **Centre for Continuing Education (CCE), IIT Mandi** *(with UP Skill Development Mission)* | 5 Jun – 4 Jul 2023 *(1 month residential)* | Hands-on Robotics &amp; AI camp (Python bots, sensors, actuators) · Certified by Dr. Tushar Jain &amp; Dr. Laxmidhar Behera |
 | **AI-ML Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Jan – Mar 2024 *(10 weeks)* | **Grade A (Very Good)** · Cert ID: `4baa804208fef5507edf1af4ac01cbc7` |
 | **Android Developer Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Apr – Jun 2024 *(10 weeks)* | Cert ID: `cf3e8f8c9ccfaf25b2a083eef5521932` |
 
@@ -93,9 +94,9 @@ target_roles: [AI/ML Engineer (Entry-Level / Junior), Computer Vision, RAG & LLM
 | Layer | Technologies |
 | :--- | :--- |
 | **AI / ML &amp; Vision** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Data Ops &amp; Quality** | `Dataset Curation` `Class Balancing` `Annotation QA` `Precision / Recall / F1` `RAG Retrieval Gating` `Prompt Engineering` |
+| **RAG, Agents &amp; Eval** | `Retrieval-Augmented Generation (RAG)` `AI Agents` `Large Language Models (LLM)` `Prompt Engineering` `Precision / Recall / F1` `Unit Testing` |
 | **Systems &amp; CI/CD** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Security &amp; Infra** | `Seqrite Endpoint Security` `LAN/WAN Diagnostics` `IP Config` `Human-in-the-Loop AI` `Zero-Trust Mindset` |
+| **Security &amp; Infra** | `Seqrite Endpoint Security` `LAN/WAN Diagnostics` `Robotics & Sensors` `Human-in-the-Loop AI` `Zero-Trust Mindset` |
 
 </div>
 
