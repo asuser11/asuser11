@@ -23,7 +23,7 @@
 
 ---
 
-### `whoami.yml` — Engineering Profile & About
+### `whoami.yml` — Engineering Profile
 
 ```yaml
 engineer: Aman Sharma
@@ -32,19 +32,16 @@ education: B.Tech CSE (Artificial Intelligence & Machine Learning) — AITM Kanp
 prior_degree: Diploma in Computer Science & Engineering — Govt. Polytechnic Unnao (73.12%), 2015–2018
 experience:
   organization: Defence Materials & Stores Research & Development Establishment (DMSRDE), DRDO, Kanpur Nagar
-  apprenticeship_role: Technician Apprentice (Computer Science & Engineering, NATS)
-  apprenticeship_duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
+  role: Technician Apprentice (Computer Science & Engineering, NATS)
+  duration: 1 Year (16 Oct 2019 – 15 Oct 2020)
   assessment: Very Good · 9/10 (Excellent) across 9 assessed competencies
-  on_call_service_role: On-Site Endpoint Security & Client-Server Systems Support Engineer (Paid Service / Task-Basis)
-  on_call_duration: Nov 2020 – May 2023 (Directly recalled on-site by DMSRDE technical staff; documented via signed Seqrite/Quick Heal service reports)
-  domains: [Client-Server OS Administration (Windows 32/64-bit & Linux), Seqrite (Quick Heal) Endpoint Security & AV Server Sync, LAN/WAN Networking]
-side_initiative: Tech Discovery Pro (@tdp05) — Technical Demonstrations & AI/ML Walkthroughs on YouTube
+  domains: [Windows & Linux Administration, Seqrite Endpoint Security, LAN/WAN Networking]
 credentials:
   - "Certificate of Proficiency (NATS, MoE, GoI) — BOAT (Northern Region), Kanpur · DMSRDE (DRDO), Very Good (16 Oct 2019 – 15 Oct 2020)"
   - "PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence — CCE, IIT Mandi (with UP Skill Development Mission), 5 Jun – 4 Jul 2023"
   - "AI-ML Virtual Internship (10 weeks, Grade A) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Jan–Mar 2024)"
   - "Android Developer Virtual Internship (10 weeks) — AICTE–EduSkills, supported by India Edu Program, Google for Developers (Apr–Jun 2024)"
-target_roles: [AI/ML Engineer (Junior), AI Data Operations, LLM Evaluation & RLHF, Computer Vision, RAG & Agent Systems]
+target_roles: [AI/ML Engineer (Entry-Level / Junior), Computer Vision, RAG & LLM Agent Systems, AI Engineering Intern]
 ```
 
 ---
@@ -79,23 +76,22 @@ target_roles: [AI/ML Engineer (Junior), AI Data Operations, LLM Evaluation & RLH
 | Program | Issuing Organization | Dates / Duration | Notes / Verification |
 | :--- | :--- | :--- | :--- |
 | **Certificate of Proficiency — Technician Apprentice (CSE)** | **Board of Apprenticeship Training (Northern Region), Kanpur** *(NATS, Ministry of Education, GoI — Training at DMSRDE, DRDO)* | 16 Oct 2019 – 15 Oct 2020 *(Issued 06 Apr 2021)* | **Overall: Very Good** · **9/10 (Excellent)** across all 9 General &amp; Technical competencies *(baseline 3–4 → 9/10)* |
-| **On-Site Endpoint Security &amp; Client-Server Systems Support** | **DMSRDE (DRDO), Kanpur** *(Directly Recalled On-Site · Paid Service / Task-Basis)* | Nov 2020 – May 2023 | **Seqrite (Quick Heal) Endpoint Security** server-client sync, AV client deployment &amp; multi-OS (Windows 32/64-bit, Linux) troubleshooting *(Signed On-Site Service Reports)* |
 | **PRAYAS 2.0 School Camp on Robotics and Artificial Intelligence** | **Centre for Continuing Education (CCE), IIT Mandi** *(with UP Skill Development Mission)* | 5 Jun – 4 Jul 2023 *(1 month)* | Hands-on Robotics &amp; AI camp |
 | **AI-ML Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Jan – Mar 2024 *(10 weeks)* | **Grade A (Very Good)** · Cert ID: `4baa804208fef5507edf1af4ac01cbc7` |
 | **Android Developer Virtual Internship** | **AICTE – EduSkills** *(Supported by India Edu Program, Google for Developers)* | Apr – Jun 2024 *(10 weeks)* | Cert ID: `cf3e8f8c9ccfaf25b2a083eef5521932` |
 
 ---
 
-### 🧰 Technology Matrix &amp; Core Skills
+### 🧰 Technology Matrix
 
 <div align="center">
 
 | Layer | Technologies |
 | :--- | :--- |
 | **AI / ML &amp; Vision** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Data Ops &amp; Quality** | `LLM Evaluation & RLHF` `Dataset Curation` `Class Balancing` `Annotation QA` `Precision / Recall / F1` `RAG Retrieval Gating` `Prompt Engineering` |
+| **Data Ops &amp; Quality** | `Dataset Curation` `Class Balancing` `Annotation QA` `Precision / Recall / F1` `RAG Retrieval Gating` `Prompt Engineering` |
 | **Systems &amp; CI/CD** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Security &amp; Infra** | `Seqrite (Quick Heal) Endpoint Security` `Client-Server OS Administration (32/64-bit)` `AV Server-Client Sync` `LAN/WAN Diagnostics` `Human-in-the-Loop AI` `Zero-Trust Mindset` |
+| **Security &amp; Infra** | `Seqrite Endpoint Security` `LAN/WAN Diagnostics` `IP Config` `Human-in-the-Loop AI` `Zero-Trust Mindset` |
 
 </div>
 
